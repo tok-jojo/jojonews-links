@@ -1,90 +1,6 @@
 {
-  "updated_at": "2026-11-22",
+  "updated_at": "2026-11-29",
   "items": [
-    {
-      "date": "2026年10月23日",
-      "period_group": "",
-      "section": "直近1ヶ月の発売・登場",
-      "category": "オーディオ",
-      "is_new": false,
-      "display_text": "Shokz×アニメ『ファントムブラッド』 OpenDots 2 ディオモデル\nDioロゴ、薔薇、「3つのほくろ」をデザイン。ボイス全4種を収録。",
-      "title": "Shokz×アニメ『ファントムブラッド』 OpenDots 2 ディオモデル",
-      "source_type": "X投稿",
-      "url": "https://x.com/jojonewsbot/status/2113232572985790745",
-      "note": ""
-    },
-    {
-      "date": "2026年10月23日",
-      "period_group": "",
-      "section": "直近1ヶ月の発売・登場",
-      "category": "オーディオ",
-      "is_new": false,
-      "display_text": "Shokz×アニメ『ファントムブラッド』 OpenRun Pro 2 ジョナサンモデル\n波紋疾走の拳と「LuckとPluck」の紋様をデザイン。ボイス全8種を収録。",
-      "title": "Shokz×アニメ『ファントムブラッド』 OpenRun Pro 2 ジョナサンモデル",
-      "source_type": "X投稿",
-      "url": "https://x.com/jojonewsbot/status/2113232418467705091",
-      "note": ""
-    },
-    {
-      "date": "2026年10月23日",
-      "period_group": "",
-      "section": "直近1ヶ月の発売・登場",
-      "category": "雑貨",
-      "is_new": false,
-      "display_text": "THE★JOJO WORLD 1st Anniversary グリッターボトル\n一周年記念イラストを使用。内容量300ml。",
-      "title": "THE★JOJO WORLD 1st Anniversary グリッターボトル",
-      "source_type": "X投稿",
-      "url": "https://x.com/jojonewsbot/status/2105254266340622366",
-      "note": ""
-    },
-    {
-      "date": "2026年10月23日",
-      "period_group": "",
-      "section": "直近1ヶ月の発売・登場",
-      "category": "雑貨",
-      "is_new": false,
-      "display_text": "THE★JOJO WORLD メダルコレクション vol.2\n全8種をランダム封入。8個セットも販売。",
-      "title": "THE★JOJO WORLD メダルコレクション vol.2",
-      "source_type": "X投稿",
-      "url": "https://x.com/jojonewsbot/status/2105255005280485596",
-      "note": ""
-    },
-    {
-      "date": "2026年10月23日",
-      "period_group": "",
-      "section": "直近1ヶ月の発売・登場",
-      "category": "雑貨",
-      "is_new": false,
-      "display_text": "THE★JOJO WORLD 原作『ジョジョ』 アクリルフレーム＆カードセット\nホログラムカード52枚とアクリルフレームのセット。",
-      "title": "THE★JOJO WORLD 原作『ジョジョ』 アクリルフレーム＆カードセット",
-      "source_type": "X投稿",
-      "url": "https://x.com/jojonewsbot/status/2111467849046950384",
-      "note": ""
-    },
-    {
-      "date": "2026年10月23日",
-      "period_group": "",
-      "section": "直近1ヶ月の発売・登場",
-      "category": "カード",
-      "is_new": false,
-      "display_text": "THE★JOJO WORLD 原作『ジョジョ』 カレンダーカード（2027年）\nキャラクターたちが訪れた場所をデザイン。",
-      "title": "THE★JOJO WORLD 原作『ジョジョ』 カレンダーカード（2027年）",
-      "source_type": "X投稿",
-      "url": "https://x.com/jojonewsbot/status/2111473543980691723",
-      "note": ""
-    },
-    {
-      "date": "2026年10月27日",
-      "period_group": "",
-      "section": "直近1ヶ月の発売・登場",
-      "category": "複数",
-      "is_new": false,
-      "display_text": "アニメ『ダイヤモンドは砕けない』粧美堂コラボアイテム\nヘアバンド＆アームバンド、メイクブラシなど。",
-      "title": "アニメ『ダイヤモンドは砕けない』粧美堂コラボアイテム",
-      "source_type": "X投稿",
-      "url": "https://x.com/jojonewsbot/status/2115066067135680605",
-      "note": ""
-    },
     {
       "date": "2026年10月第5週",
       "period_group": "",
@@ -290,6 +206,18 @@
       "note": ""
     },
     {
+      "date": "2026年11月第2週",
+      "period_group": "",
+      "section": "直近1ヶ月の発売・登場",
+      "category": "雑貨",
+      "is_new": false,
+      "display_text": "アニメ『黄金の風』マウスシートコレクション\nカプセルトイ。全6種（ジョルノ、ブチャ、アバ、ミスタ、ナラ、フーゴ）。",
+      "title": "アニメ『黄金の風』マウスシートコレクション",
+      "source_type": "X投稿",
+      "url": "https://x.com/jojonewsbot/status/2112338641725059316",
+      "note": ""
+    },
+    {
       "date": "2026年11月17日",
       "period_group": "",
       "section": "直近1ヶ月の発売・登場",
@@ -342,7 +270,7 @@
       "period_group": "",
       "section": "直近1ヶ月の発売・登場",
       "category": "ファッション",
-      "is_new": true,
+      "is_new": false,
       "display_text": "glamb Tee THE★JOJO WORLD Limited vol.2\n「黄金の風」の登場シーンをモチーフにしたコラボTシャツ第2弾。",
       "title": "glamb Tee THE★JOJO WORLD Limited vol.2",
       "source_type": "X投稿",
@@ -354,7 +282,7 @@
       "period_group": "",
       "section": "直近1ヶ月の発売・登場",
       "category": "一番くじ",
-      "is_new": true,
+      "is_new": false,
       "display_text": "一番くじ ジョジョの奇妙な冒険 The Gathering of RIVALS\nアニメ『ジョジョの奇妙な冒険』シリーズ歴代の宿敵達が勢ぞろい。",
       "title": "一番くじ ジョジョの奇妙な冒険 The Gathering of RIVALS",
       "source_type": "X投稿",
@@ -374,9 +302,21 @@
       "note": ""
     },
     {
+      "date": "2026年11月21日",
+      "period_group": "",
+      "section": "直近1ヶ月の発売・登場",
+      "category": "ぬいぐるみ",
+      "is_new": false,
+      "display_text": "アニメ『スターダストクルセイダース』てちぬい\nアミューズメント専用景品。自立する約10cm。DIO、花京院、ポルナレフの全3種。",
+      "title": "アニメ『スターダストクルセイダース』てちぬい",
+      "source_type": "X投稿",
+      "url": "https://x.com/jojonewsbot/status/2098298960238764505",
+      "note": ""
+    },
+    {
       "date": "2026年11月第3週",
       "period_group": "",
-      "section": "11月の発売・登場予定",
+      "section": "直近1ヶ月の発売・登場",
       "category": "カプセルトイ",
       "is_new": false,
       "display_text": "アニメ『スティール・ボール・ラン』カプセルフィギュアコレクション08\nジョニィ、スローダンサー、ジャイロ、ディエゴの全4種。",
@@ -388,7 +328,7 @@
     {
       "date": "2026年11月25日～12月16日",
       "period_group": "",
-      "section": "11月の発売・登場予定",
+      "section": "直近1ヶ月の発売・登場",
       "category": "複数",
       "is_new": false,
       "display_text": "アニメ『ダイヤモンドは砕けない』新商品\nアクリルスタンド、等身大タペストリーなど。MEDICOS SHOP限定OSMOスタンプも。",
@@ -400,7 +340,7 @@
     {
       "date": "2026年11月27日",
       "period_group": "",
-      "section": "11月の発売・登場予定",
+      "section": "直近1ヶ月の発売・登場",
       "category": "フィギュア",
       "is_new": false,
       "display_text": "BUSHIROAD THE BOX コレクションフィギュアRICH\n全5種のブラインド商品。",
@@ -412,13 +352,61 @@
     {
       "date": "2026年11月27日～29日",
       "period_group": "",
-      "section": "11月の発売・登場予定",
+      "section": "直近1ヶ月の発売・登場",
       "category": "複数",
-      "is_new": true,
+      "is_new": false,
       "display_text": "アニメ『スティール・ボール・ラン』×Kroi コラボグッズ（全6種）\nTシャツ2種・雑貨4種。渋谷のポップアップで販売。",
       "title": "アニメ『スティール・ボール・ラン』×Kroi コラボグッズ（全6種）",
       "source_type": "X投稿",
       "url": "https://x.com/jojonewsbot/status/2123455488956547173",
+      "note": ""
+    },
+    {
+      "date": "2026年11月26日",
+      "period_group": "",
+      "section": "直近1ヶ月の発売・登場",
+      "category": "ファッション",
+      "is_new": true,
+      "display_text": "アニメ『ファントムブラッド／戦闘潮流』 P.S.FAスーツコレクション\nジョナサン＆ディオ、ジョセフ＆シーザー、柱の男たちをイメージした3モデル。",
+      "title": "アニメ『ファントムブラッド／戦闘潮流』 P.S.FAスーツコレクション",
+      "source_type": "X投稿",
+      "url": "https://x.com/jojonewsbot/status/2126613265497370920",
+      "note": ""
+    },
+    {
+      "date": "2026年11月27日",
+      "period_group": "",
+      "section": "直近1ヶ月の発売・登場",
+      "category": "ファッション",
+      "is_new": true,
+      "display_text": "アニメ『ダイヤモンドは砕けない』TIGORAコラボ商品\n第3弾。ジャケットやTシャツなど全9アイテム。",
+      "title": "アニメ『ダイヤモンドは砕けない』TIGORAコラボ商品",
+      "source_type": "X投稿",
+      "url": "https://x.com/jojonewsbot/status/2126626611713974733",
+      "note": ""
+    },
+    {
+      "date": "2026年11月27日",
+      "period_group": "",
+      "section": "直近1ヶ月の発売・登場",
+      "category": "雑貨",
+      "is_new": false,
+      "display_text": "ぷちっしゅ！ アニメ『ジョジョの奇妙な冒険』 vol.2\nアミューズメント専用景品。 「ぷちっしゅ」シリーズ第2弾。",
+      "title": "ぷちっしゅ！ アニメ『ジョジョの奇妙な冒険』 vol.2",
+      "source_type": "X投稿",
+      "url": "https://x.com/jojonewsbot/status/2098324594172309954",
+      "note": ""
+    },
+    {
+      "date": "2026年11月27日",
+      "period_group": "",
+      "section": "直近1ヶ月の発売・登場",
+      "category": "ぬいぐるみ",
+      "is_new": false,
+      "display_text": "ぴんぐるみ アニメ『ジョジョの奇妙な冒険』 vol.2\nアミューズメント専用景品。ぬいぐるみバッジ「ぴんぐるみ」シリーズ第2弾。",
+      "title": "ぴんぐるみ アニメ『ジョジョの奇妙な冒険』 vol.2",
+      "source_type": "X投稿",
+      "url": "https://x.com/jojonewsbot/status/2098325136294531083",
       "note": ""
     },
     {
@@ -446,18 +434,6 @@
       "note": ""
     },
     {
-      "date": "2026年11月21日",
-      "period_group": "",
-      "section": "11月の発売・登場予定",
-      "category": "ぬいぐるみ",
-      "is_new": false,
-      "display_text": "アニメ『スターダストクルセイダース』てちぬい\nアミューズメント専用景品。自立する約10cm。DIO、花京院、ポルナレフの全3種。",
-      "title": "アニメ『スターダストクルセイダース』てちぬい",
-      "source_type": "X投稿",
-      "url": "https://x.com/jojonewsbot/status/2098298960238764505",
-      "note": ""
-    },
-    {
       "date": "2026年11月下旬",
       "period_group": "",
       "section": "11月の発売・登場予定",
@@ -467,42 +443,6 @@
       "title": "アニメ『ジョジョの奇妙な冒険 ファントムブラッド』石仮面の壁掛け時計",
       "source_type": "X投稿",
       "url": "https://x.com/jojonewsbot/status/2115755203647644137",
-      "note": ""
-    },
-    {
-      "date": "2026年11月27日",
-      "period_group": "",
-      "section": "11月の発売・登場予定",
-      "category": "雑貨",
-      "is_new": false,
-      "display_text": "ぷちっしゅ！ アニメ『ジョジョの奇妙な冒険』 vol.2\nアミューズメント専用景品。 「ぷちっしゅ」シリーズ第2弾。",
-      "title": "ぷちっしゅ！ アニメ『ジョジョの奇妙な冒険』 vol.2",
-      "source_type": "X投稿",
-      "url": "https://x.com/jojonewsbot/status/2098324594172309954",
-      "note": ""
-    },
-    {
-      "date": "2026年11月27日",
-      "period_group": "",
-      "section": "11月の発売・登場予定",
-      "category": "ぬいぐるみ",
-      "is_new": false,
-      "display_text": "ぴんぐるみ アニメ『ジョジョの奇妙な冒険』 vol.2\nアミューズメント専用景品。ぬいぐるみバッジ「ぴんぐるみ」シリーズ第2弾。",
-      "title": "ぴんぐるみ アニメ『ジョジョの奇妙な冒険』 vol.2",
-      "source_type": "X投稿",
-      "url": "https://x.com/jojonewsbot/status/2098325136294531083",
-      "note": ""
-    },
-    {
-      "date": "2026年11月 第2週",
-      "period_group": "",
-      "section": "11月の発売・登場予定",
-      "category": "雑貨",
-      "is_new": false,
-      "display_text": "アニメ『黄金の風』マウスシートコレクション\nカプセルトイ。全6種（ジョルノ、ブチャ、アバ、ミスタ、ナラ、フーゴ）。",
-      "title": "アニメ『黄金の風』マウスシートコレクション",
-      "source_type": "X投稿",
-      "url": "https://x.com/jojonewsbot/status/2112338641725059316",
       "note": ""
     },
     {
@@ -794,7 +734,55 @@
       "note": ""
     },
     {
-      "date": "2026年10月2日〜11月30日",
+      "date": "2026年12月下旬",
+      "period_group": "",
+      "section": "12月の発売・登場予定",
+      "category": "ぬいぐるみ",
+      "is_new": false,
+      "display_text": "Chibiぬいぐるみ 岸辺露伴／ヘブンズ・ドアー\n岸辺露伴、ヘブンズ・ドアーの全2種。",
+      "title": "Chibiぬいぐるみ 岸辺露伴／ヘブンズ・ドアー",
+      "source_type": "X投稿",
+      "url": "https://x.com/jojonewsbot/status/2098722202611048908",
+      "note": ""
+    },
+    {
+      "date": "2026年12月下旬",
+      "period_group": "",
+      "section": "12月の発売・登場予定",
+      "category": "雑貨",
+      "is_new": true,
+      "display_text": "アニメ『スターダストクルセイダース』イギーのスマホスタンド\nアミューズメント専用景品。全1種、約15cm。",
+      "title": "アニメ『スターダストクルセイダース』イギーのスマホスタンド",
+      "source_type": "X投稿",
+      "url": "https://x.com/jojonewsbot/status/2126626904635736566",
+      "note": ""
+    },
+    {
+      "date": "2026年12月下旬",
+      "period_group": "",
+      "section": "12月の発売・登場予定",
+      "category": "雑貨",
+      "is_new": true,
+      "display_text": "アニメ『ダイヤモンドは砕けない』治せる貯金箱 アンジェロ岩\nアミューズメント専用景品。全1種、約13cm。",
+      "title": "アニメ『ダイヤモンドは砕けない』治せる貯金箱 アンジェロ岩",
+      "source_type": "X投稿",
+      "url": "https://x.com/jojonewsbot/status/2126627136773779582",
+      "note": ""
+    },
+    {
+      "date": "2026年12月下旬",
+      "period_group": "",
+      "section": "12月の発売・登場予定",
+      "category": "フィギュア",
+      "is_new": false,
+      "display_text": "ダイヤモンドは砕けない コレクションフィギュアRICH\nカプセルトイ全5種。仗助、康一、億泰、露伴、吉良。",
+      "title": "ダイヤモンドは砕けない コレクションフィギュアRICH",
+      "source_type": "X投稿",
+      "url": "https://x.com/jojonewsbot/status/2098787114976780718",
+      "note": ""
+    },
+    {
+      "date": "2026年10月2日～11月30日",
       "period_group": "",
       "section": "予約・受注受付中",
       "category": "複数",
@@ -806,15 +794,51 @@
       "note": ""
     },
     {
-      "date": "2026年10月9日～11月23日",
+      "date": "2026年11月6日～1月5日",
       "period_group": "",
       "section": "予約・受注受付中",
-      "category": "雑貨",
+      "category": "フィギュア",
       "is_new": false,
-      "display_text": "アニメ『スティール・ボール・ラン』×NTTドコモ\nコラボ限定オリジナルグッズを販売。受注生産商品も展開。",
-      "title": "アニメ『スティール・ボール・ラン』×NTTドコモ",
+      "display_text": "超像可動「ジョニィ・ジョースター・サード」 WF2027冬\n2月下旬以降発送。WF限定セリフプレートとMEDICOS限定「タスクACT1」が付属。",
+      "title": "超像可動「ジョニィ・ジョースター・サード」 WF2027冬",
       "source_type": "X投稿",
-      "url": "https://x.com/jojonewsbot/status/2114009000648036479",
+      "url": "https://x.com/jojonewsbot/status/2126993952721227991",
+      "note": ""
+    },
+    {
+      "date": "2026年11月6日～1月5日",
+      "period_group": "",
+      "section": "予約・受注受付中",
+      "category": "フィギュア",
+      "is_new": false,
+      "display_text": "超像可動「ジョナサン・ジョースター・サード」 WF2027冬\n2月下旬以降発送。WF限定セリフプレートが付属。",
+      "title": "超像可動「ジョナサン・ジョースター・サード」 WF2027冬",
+      "source_type": "X投稿",
+      "url": "https://x.com/jojonewsbot/status/2126992465727209725",
+      "note": ""
+    },
+    {
+      "date": "2026年11月6日～1月5日",
+      "period_group": "",
+      "section": "予約・受注受付中",
+      "category": "フィギュア",
+      "is_new": false,
+      "display_text": "超像可動「キラークイーン Ver. CLEAR & GOLD」 WF2027冬\n2月下旬以降発送。「シアーハートアタック」「ストレイ・キャット」が付属。",
+      "title": "超像可動「キラークイーン Ver. CLEAR & GOLD」 WF2027冬",
+      "source_type": "X投稿",
+      "url": "https://x.com/jojonewsbot/status/2126994188537585813",
+      "note": ""
+    },
+    {
+      "date": "2026年11月6日～1月8日",
+      "period_group": "",
+      "section": "予約・受注受付中",
+      "category": "フィギュア",
+      "is_new": false,
+      "display_text": "ねんどろいど「ジョニィ・ジョースター」\n「タスク ACT1」等が付属。予約特典「進化した姿のジョニィの能力パーツ」。",
+      "title": "ねんどろいど「ジョニィ・ジョースター」",
+      "source_type": "X投稿",
+      "url": "https://x.com/jojonewsbot/status/2126990026299068421",
       "note": ""
     },
     {
@@ -830,67 +854,7 @@
       "note": ""
     },
     {
-      "date": "2026年11月20日",
-      "period_group": "",
-      "section": "予約・受注受付中",
-      "category": "フィギュア",
-      "is_new": false,
-      "display_text": "超像Artプレミアム「スケアリーモンスターズ」\nMEDICOS ONLINE SHOP限定販売（日本国内）。",
-      "title": "超像Artプレミアム「スケアリーモンスターズ」",
-      "source_type": "X投稿",
-      "url": "https://x.com/jojonewsbot/status/2121636879678480780",
-      "note": ""
-    },
-    {
-      "date": "2027年2月下旬",
-      "period_group": "",
-      "section": "予約・受注受付中",
-      "category": "フィギュア",
-      "is_new": false,
-      "display_text": "超像可動「ジョニィ・ジョースター・サード」 WF2027冬\n2月下旬以降発送。WF限定セリフプレートとMEDICOS限定「タスクACT1」が付属。",
-      "title": "超像可動「ジョニィ・ジョースター・サード」 WF2027冬",
-      "source_type": "X投稿",
-      "url": "https://x.com/jojonewsbot/status/2116135482614763776",
-      "note": ""
-    },
-    {
-      "date": "2027年2月下旬",
-      "period_group": "",
-      "section": "予約・受注受付中",
-      "category": "フィギュア",
-      "is_new": false,
-      "display_text": "超像可動「ジョナサン・ジョースター・サード」 WF2027冬\n2月下旬以降発送。WF限定セリフプレートが付属。",
-      "title": "超像可動「ジョナサン・ジョースター・サード」 WF2027冬",
-      "source_type": "X投稿",
-      "url": "https://x.com/jojonewsbot/status/2116134672250122319",
-      "note": ""
-    },
-    {
-      "date": "2027年2月下旬",
-      "period_group": "",
-      "section": "予約・受注受付中",
-      "category": "フィギュア",
-      "is_new": false,
-      "display_text": "超像可動「キラークイーン Ver. CLEAR & GOLD」 WF2027冬\n2月下旬以降発送。「シアーハートアタック」「ストレイ・キャット」が付属。",
-      "title": "超像可動「キラークイーン Ver. CLEAR & GOLD」 WF2027冬",
-      "source_type": "X投稿",
-      "url": "https://x.com/jojonewsbot/status/2116134009948471789",
-      "note": ""
-    },
-    {
-      "date": "2027年5月",
-      "period_group": "",
-      "section": "予約・受注受付中",
-      "category": "フィギュア",
-      "is_new": false,
-      "display_text": "スタチューレジェンド「ザ・フール」（再販）\n発売予定日：2027年5月",
-      "title": "スタチューレジェンド「ザ・フール」（再販）",
-      "source_type": "X投稿",
-      "url": "https://x.com/jojonewsbot/status/2101592749355257887",
-      "note": ""
-    },
-    {
-      "date": "2027年6月",
+      "date": "2026年11月11日～1月19日",
       "period_group": "",
       "section": "予約・受注受付中",
       "category": "フィギュア",
@@ -899,6 +863,30 @@
       "title": "超像可動「カーズ」「エシディシ」「ワムウ」再販",
       "source_type": "X投稿",
       "url": "https://x.com/jojonewsbot/status/2121856375236284609",
+      "note": ""
+    },
+    {
+      "date": "2026年11月20日～2月15日",
+      "period_group": "",
+      "section": "予約・受注受付中",
+      "category": "フィギュア",
+      "is_new": false,
+      "display_text": "超像Artプレミアム「スケアリーモンスターズ」\nMEDICOS ONLINE SHOP限定販売（日本国内）。",
+      "title": "超像Artプレミアム「スケアリーモンスターズ」",
+      "source_type": "X投稿",
+      "url": "https://x.com/jojonewsbot/status/2126978905009713564",
+      "note": ""
+    },
+    {
+      "date": "2026年11月27日～2月17日",
+      "period_group": "",
+      "section": "予約・受注受付中",
+      "category": "フィギュア",
+      "is_new": false,
+      "display_text": "ねんどろいど「ディエゴ・ブランドー」\n「半恐竜顔」「恐竜の尻尾」等が付属。予約特典「ネズミ恐竜」。",
+      "title": "ねんどろいど「ディエゴ・ブランドー」",
+      "source_type": "X投稿",
+      "url": "https://x.com/jojonewsbot/status/2126990372383641858",
       "note": ""
     },
     {
@@ -911,18 +899,6 @@
       "title": "ねんどろいど「ディエゴ・ブランドー DX」",
       "source_type": "X投稿",
       "url": "https://x.com/jojonewsbot/status/2126990797673513119",
-      "note": ""
-    },
-    {
-      "date": "2027年3月",
-      "period_group": "",
-      "section": "新着情報",
-      "category": "ぬいぐるみ",
-      "is_new": true,
-      "display_text": "アニメ『ジョジョの奇妙な冒険』To Be Continued ぬいぐるみ\n「To Be Continued...」の矢印を再現。モノクロ・カラー全2種。",
-      "title": "アニメ『ジョジョの奇妙な冒険』To Be Continued ぬいぐるみ",
-      "source_type": "X投稿",
-      "url": "https://x.com/jojonewsbot/status/2122630065058119868",
       "note": ""
     }
   ],
