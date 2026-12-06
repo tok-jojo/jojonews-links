@@ -119,7 +119,7 @@ const renderItem=x=>{
   </article>`;
 };
 const sectionOrder={
-  info:["直近1か月の発売・配信・開催情報","現在開催中・配信中・実施中","今後3か月の発売・配信・開催予定"],
+  info:["直近1か月の発売・配信・開催情報","現在開催中・配信中・実施中","今後3か月の発売・配信・開催予定","新着情報"],
   goods:["直近1ヶ月の発売・登場","今後1ヶ月の発売・登場予定","予約・受注受付中","予約・受注受付予定","新着情報"]
 };
 const sectionFor=(x,kind)=>{
@@ -133,6 +133,7 @@ const sectionFor=(x,kind)=>{
     return s||"その他";
   }
   const p=String(x.period_group||"");
+  if(p==="新着情報") return "新着情報";
   if(/^直近/.test(p))return "直近1か月の発売・配信・開催情報";
   if(/開催中|実施中/.test(p))return "現在開催中・配信中・実施中";
   return "今後3か月の発売・配信・開催予定";
